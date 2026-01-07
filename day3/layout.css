@@ -1,0 +1,33 @@
+.nav {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  font-size: 15px;
+  color: rgb(252, 253, 249);
+  background-color: black;
+}
+.body {
+  background-color: black;
+}
+.menu {
+  display: flex;
+  gap: 10px;
+}
+btn1 {
+  border: none;
+  border-radius: 500px;
+}
+blockquote {
+  color: white;
+  font-size: 40px;
+  text-align: center;
+}
+.blockquote-footer {
+  color: white;
+  text-align: center;
+}

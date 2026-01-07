@@ -1,0 +1,19 @@
+h1:hover {
+  color: blueviolet;
+}
+
+@media (min-width: 600px) {
+  h1 {
+    color: aqua;
+  }
+}
+@media (min-width: 900px) {
+  h1 {
+    color: rgb(125, 191, 11);
+  }
+}
+@media (min-width: 1200px) {
+  h1 {
+    color: rgb(173, 17, 98);
+  }
+}
